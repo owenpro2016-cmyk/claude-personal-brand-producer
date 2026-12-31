@@ -16,22 +16,23 @@ productor-marca-personal/
 └── SKILL.md
 ```
 
-## Instalar en Claude
-### Claude.ai
-1. Descarga este repositorio como ZIP desde **Code → Download ZIP**.
-2. En Claude, abre **Settings → Capabilities → Skills** (la ubicación puede variar según la versión).
-3. Usa la opción para añadir o subir una skill e importa el ZIP.
-4. Activa la skill si Claude muestra un interruptor de activación.
+## Instalar en Claude.ai
+1. En GitHub, pulsa **Code → Download ZIP** y extrae el repositorio.
+2. Comprime únicamente la carpeta `productor-marca-personal` (no incluyas el README del repositorio).
+3. En Claude, abre **Customize → Skills** o **Settings → Capabilities → Skills**, según la interfaz.
+4. Selecciona **Create skill → Upload a skill** y sube el ZIP de esa carpeta.
+5. Activa la skill en tu lista de Skills.
 
-### Claude Code
-Clona este repositorio y coloca la carpeta `productor-marca-personal` dentro de `.claude/skills/` de tu proyecto o de tu directorio personal de skills. La ruta final debe contener `.claude/skills/productor-marca-personal/SKILL.md`.
+También puedes abrir directamente el [archivo SKILL.md](productor-marca-personal/SKILL.md).
 
-> La skill proporciona instrucciones y flujos de trabajo. No conecta por sí sola cuentas de HyperFrames o ElevenLabs ni ejecuta CapCut; Claude puede preparar materiales y código, mientras que las acciones en esas herramientas dependen del acceso y entorno disponibles.
+## Instalar en Claude Code
+Clona este repositorio y coloca la carpeta `productor-marca-personal` en una de estas rutas:
+- En el proyecto: `.claude/skills/productor-marca-personal/SKILL.md`
+- Para tu usuario: `~/.claude/skills/productor-marca-personal/SKILL.md`
 
 ## Herramientas recomendadas
 - **CapCut:** edición de vídeo.
 - **HyperFrames:** motion graphics.
 - **ElevenLabs:** generación de voz.
 
-## Licencia
-Consulta el archivo LICENSE antes de reutilizar o redistribuir este proyecto.
+> La skill proporciona instrucciones y flujos de trabajo. No conecta por sí sola cuentas de HyperFrames o ElevenLabs ni ejecuta CapCut; Claude puede preparar materiales y código, mientras que las acciones en esas herramientas dependen del acceso y entorno disponibles.
